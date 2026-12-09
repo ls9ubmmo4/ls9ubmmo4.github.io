@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>幸瘾_校园np1v3_青春校园成长故事_幸瘾品牌官网</title>
+<meta name="description" content="幸瘾品牌官网，聚焦校园np1v3青春成长故事，分享校园生活记录、人物故事与青春资讯，传递真实温暖的校园叙事与成长陪伴。">
+<meta name="keywords" content="幸瘾,校园np1v3,校园故事,青春成长,校园生活,人物故事">
+<meta name="author" content="幸瘾">
+<meta name="theme-color" content="#3B4C8C">
+<meta property="og:title" content="幸瘾_校园np1v3_青春校园成长故事_幸瘾品牌官网">
+<meta property="og:description" content="幸瘾品牌官网，聚焦校园np1v3青春成长故事，分享校园生活记录、人物故事与青春资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#3B4C8C;
+  --main-deep:#28336B;
+  --accent:#E8A33D;
+  --accent-soft:#FBEBD0;
+  --ink:#1F2436;
+  --ink-soft:#4A5268;
+  --line:#DDE1EC;
+  --bg:#F6F7FB;
+  --card:#FFFFFF;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(40,51,107,.10);
+  --shadow-sm:0 4px 12px rgba(40,51,107,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(44px,7vw,84px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(24px,4vw,40px)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--main);
+  background:var(--accent-soft);padding:4px 12px;border-radius:999px;font-weight:600;margin-bottom:12px;
+}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);margin-bottom:.5em}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{color:var(--ink-soft);font-size:clamp(.94rem,1.6vw,1.02rem)}
+.muted{color:var(--ink-soft)}
+
+/* 顶部导航 */
+.header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.22rem;color:var(--main-deep);letter-spacing:.04em}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--accent-soft)}
+.nav-links{display:flex;align-items:center;gap:clamp(10px,2vw,26px)}
+.nav-links a{font-size:.94rem;font-weight:600;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--main);border-bottom-color:var(--accent);outline:none}
+.nav-cta{
+  background:var(--main);color:#fff;padding:9px 18px;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:background .2s,transform .2s;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--main-deep);color:#fff;transform:translateY(-1px)}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--main-deep);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#EEF1FA 0%,#F9F4EA 55%,#E9EDF9 100%);
+  padding:clamp(52px,9vw,104px) 0 clamp(48px,8vw,92px);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,163,61,.22),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,60px);align-items:center;position:relative;z-index:1}
+.hero h1{margin:14px 0 18px;color:var(--main-deep)}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:8px;background:var(--accent-soft);z-index:-1;border-radius:4px}
+.hero p{max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--main);color:#fff}
+.btn-primary:hover{background:var(--main-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--main);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main);color:var(--main);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,40px);margin-top:34px}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--main-deep)}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3.4;object-fit:cover}
+.hero-card{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:14px;padding:14px 18px;
+  box-shadow:var(--shadow-sm);border:1px solid var(--line);max-width:230px;
+}
+.hero-card b{display:block;color:var(--main);font-size:.92rem;margin-bottom:2px}
+.hero-card span{font-size:.78rem;color:var(--ink-soft)}
+
+/* 数据条 */
+.strip{background:var(--main-deep);color:#fff;padding:clamp(20px,3vw,28px) 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.strip-grid b{display:block;font-size:clamp(1.1rem,2.2vw,1.5rem);color:var(--accent)}
+.strip-grid span{font-size:.8rem;color:#C9D2EE}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,56px);align-items:center}
+.about-figure img{border-radius:var(--radius);object-fit:cover;aspect-ratio:5/4;box-shadow:var(--shadow-sm)}
+.about-list{margin-top:22px;display:grid;gap:14px}
+.about-list li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.about-list .tick{
+  flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);
+  color:var(--main-deep);display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;margin-top:3px;
+}
+
+/* 故事卡片 + 标签筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.86rem;
+  font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.6vw,26px)}
+.story-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.story-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.story-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.story-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--main);background:var(--accent-soft);padding:3px 10px;border-radius:999px;width:fit-content;letter-spacing:.04em}
+.story-body h3{font-size:1.06rem;color:var(--ink)}
+.story-body p{font-size:.9rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:10px;border-top:1px dashed var(--line)}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.82rem;
+  color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--main-deep)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--main-deep);font-weight:700}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.meta-time{font-size:.78rem;color:#8A92A8}
+
+/* 人物 */
+.people-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2.4vw,24px)}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;text-align:center;
+  transition:transform .25s,box-shadow .25s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow-sm)}
+.person img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto 14px;border:3px solid var(--accent-soft)}
+.person h3{font-size:1rem;margin-bottom:4px}
+.person .role{font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:10px}
+.person p{font-size:.86rem}
+
+/* 观点 / 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.6vw,24px)}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,3vw,26px);
+  display:flex;gap:18px;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:var(--main);box-shadow:var(--shadow-sm)}
+.date-box{
+  flex:0 0 62px;height:62px;border-radius:12px;background:var(--main);color:#fff;text-align:center;
+  display:flex;flex-direction:column;justify-content:center;line-height:1.15;
+}
+.date-box b{font-size:1.24rem;color:#fff}
+.date-box span{font-size:.72rem;color:#C9D2EE}
+.news-item h3{font-size:1rem;margin-bottom:6px}
+.news-item p{font-size:.88rem}
+
+/* FAQ */
+.faq{max-width:900px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 20px;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{color:var(--main)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--main);font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 18px;font-size:.92rem}
+
+/* 联系/合作 */
+.contact{
+  background:linear-gradient(130deg,var(--main-deep),var(--main) 60%,#4C5FA5);
+  color:#fff;border-radius:24px;padding:clamp(30px,5vw,56px);display:grid;
+  grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,48px);align-items:center;
+}
+.contact h2{color:#fff}
+.contact p{color:#D7DDF2}
+.contact-form{display:grid;gap:12px}
+.contact-form input,.contact-form select{
+  width:100%;padding:12px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;font-family:inherit;
+}
+.contact-form input::placeholder{color:#C9D2EE}
+.contact-form select option{color:var(--ink)}
+.contact-form input:focus,.contact-form select:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.18)}
+.contact-form button{
+  background:var(--accent);color:#23180A;border:none;padding:13px;border-radius:10px;font-weight:700;
+  cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.contact-form button:hover{background:#F2B857;transform:translateY(-1px)}
+.form-tip{font-size:.84rem;color:#FBEBD0;min-height:1.2em}
+
+/* 页脚 */
+.footer{background:#1B2138;color:#B9C1D9;padding:clamp(40px,6vw,64px) 0 28px;margin-top:clamp(40px,6vw,80px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(22px,4vw,40px)}
+.footer h4{color:#fff;font-size:.98rem;margin-bottom:14px}
+.footer p,.footer li a{color:#AEB7D3;font-size:.88rem}
+.footer li{margin-bottom:9px}
+.footer li a:hover{color:var(--accent)}
+.footer-brand .logo{color:#fff;margin-bottom:12px}
+.footer-bottom{
+  margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:#8E98B8;
+}
+.share-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.share-btn{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#D7DDF2;
+  padding:6px 14px;border-radius:999px;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.share-btn:hover{background:rgba(255,255,255,.2);color:#fff}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:clamp(14px,3vw,30px);bottom:clamp(14px,3vw,30px);width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--main-deep);transform:translateY(-3px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,24px);background:#1B2138;color:#fff;
+  padding:11px 22px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .people-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:66px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;
+    padding:14px 6vw 22px;gap:4px;border-bottom:1px solid var(--line);box-shadow:var(--shadow-sm);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;border-bottom:1px solid var(--line);font-size:1rem}
+  .nav-links a:last-child{border-bottom:none}
+  .nav-links .nav-cta{text-align:center;border-bottom:none;margin-top:8px}
+  .burger{display:flex}
+  .nav{position:relative}
+  .strip-grid{grid-template-columns:repeat(2,1fr);gap:22px}
+  .news-grid{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-card{position:static;margin-top:16px;max-width:none}
+}
+@media (max-width:560px){
+  .card-grid{grid-template-columns:1fr}
+  .people-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="幸瘾 首页"><span class="dot" aria-hidden="true"></span>幸瘾</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">关于幸瘾</a>
+      <a href="#stories">校园故事</a>
+      <a href="#people">人物志</a>
+      <a href="#insight">青春观察</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact" class="nav-cta">加入共建</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园叙事 · 青春成长</span>
+        <h1 id="hero-title">在<em>幸瘾</em>里，遇见真实的校园成长故事</h1>
+        <p>幸瘾是一个专注校园生活的青春叙事品牌，围绕校园np1v3的创作视角，记录课堂内外的细微情绪、同伴之间的真诚相处，以及每一个正在长成自己的年轻身影。我们相信，被认真讲述的青春，会变成值得反复回味的幸运。</p>
+        <div class="hero-actions">
+          <a href="#stories" class="btn btn-primary">阅读校园故事</a>
+          <a href="#contact" class="btn btn-ghost">投稿与共创</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1280+</b><span>篇校园故事记录</span></div>
+          <div><b>36</b><span>所合作校园社群</span></div>
+          <div><b>92%</b><span>读者留存回访率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="幸瘾校园故事中学生们在图书馆一起阅读讨论的青春场景" width="900" height="760" loading="eager">
+        <figcaption class="hero-card">
+          <b>幸瘾 · 校园观察计划</b>
+          <span>每周更新校园生活与成长故事</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="strip" aria-label="幸瘾数据概览">
+    <div class="wrap strip-grid">
+      <div><b>2019</b><span>幸瘾品牌起步年份</span></div>
+      <div><b>7 年</b><span>持续校园内容陪伴</span></div>
+      <div><b>240 万</b><span>累计阅读人次</span></div>
+      <div><b>100%</b><span>原创校园叙事比例</span></div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <span class="eyebrow">关于幸瘾</span>
+          <h2 id="about-title">把校园日常写成值得收藏的青春文本</h2>
+          <p>幸瘾从校园出发，坚持以平视的视角看待年轻人的生活。我们不做高高在上的说教，也不制造戏剧化的冲突，而是走进教室、操场、宿舍与社团活动室，把那些看似普通却独一无二的瞬间整理成可以被阅读、被共鸣的故事。校园np1v3的叙事方式，让同一段青春能从不同角度被看见，也让读者更容易在自己的经历里找到回声。</p>
+          <ul class="about-list">
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>真实优先：</strong>所有故事来自校园生活的观察与整理，保留细节与情绪的原貌，不夸张、不粉饰。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>成长视角：</strong>关注人物在校园中的选择与变化，记录他们如何一点点确认自己的方向。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><strong>多方共创：</strong>与校园社群、学生作者、生活方式伙伴共同完成内容，让叙事更有层次。</span></li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=820&q=80" alt="幸瘾校园叙事中校园建筑与林荫道的宁静早晨" width="820" height="656" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 校园故事 + 标签筛选 -->
+  <section class="section" id="stories" aria-labelledby="stories-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">校园故事</span>
+        <h2 id="stories-title">幸瘾精选：正在发生的校园叙事</h2>
+        <p>点击标签筛选你感兴趣的校园故事主题，每篇都从具体场景出发，讲述校园np1v3视角下的人与人之间的相处与成长。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="故事标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="宿舍">宿舍日常</button>
+        <button class="chip" data-filter="课堂">课堂内外</button>
+        <button class="chip" data-filter="社团">社团活动</button>
+        <button class="chip" data-filter="成长">成长选择</button>
+      </div>
+      <div class="card-grid" id="storyGrid">
+        <article class="story-card" data-cat="宿舍">
+          <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=640&q=80" alt="幸瘾校园故事中宿舍窗边同学们夜谈的温暖灯光" width="640" height="400" loading="lazy">
+          <div class="story-body">
+            <span class="tag">宿舍日常</span>
+            <h3>熄灯之后的三十分钟</h3>
+            <p>宿舍里最安静的时刻，往往也是彼此最坦诚的时刻。四个人从白天的课程聊到未来的方向，那些没说完的话，在黑暗里慢慢接上了。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">128</span> 喜欢</button>
+              <span class="meta-time">12 月 · 校园观察</span>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="课堂">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=80" alt="幸瘾校园故事中教室里学生认真听课做笔记的场景" width="640" height="400" loading="lazy">
+          <div class="story-body">
+            <span class="tag">课堂内外</span>
+            <h3>被一场讨论改变的下午</h3>
+            <p>那节选修课没有人低头看手机。一个问题抛出来，教室里第一次出现了真正的对话，也第一次有人勇敢说出不同的答案。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">96</span> 喜欢</button>
+              <span class="meta-time">12 月 · 课堂实录</span>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="社团">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=640&q=80" alt="幸瘾校园故事中社团伙伴们围坐策划活动的青春画面" width="640" height="400" loading="lazy">
+          <div class="story-body">
+            <span class="tag">社团活动</span>
+            <h3>一场没有彩排的纳新</h3>
+            <p>招新摊位前一天才搭好，海报是手绘的，流程是临场想的。可就是这场混乱又热烈的纳新，让一群人成了后来最熟的朋友。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">153</span> 喜欢</button>
+              <span class="meta-time">11 月 · 社团纪事</span>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="成长">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=80" alt="幸瘾校园故事中学生在课桌前规划未来的专注身影" width="640" height="400" loading="lazy">
+          <div class="story-body">
+            <span class="tag">成长选择</span>
+            <h3>在岔路口写下自己的答案</h3>
+            <p>选课、转专业、实习方向，每一项都像是提前到来的成人考题。故事里的他们，用了整整一个学期才想明白自己真正想要什么。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">187</span> 喜欢</button>
+              <span class="meta-time">11 月 · 成长手记</span>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="宿舍">
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=640&q=80" alt="幸瘾校园故事中室友们一起在公共空间分享晚餐的日常" width="640" height="400" loading="lazy">
+          <div class="story-body">
+            <span class="tag">宿舍日常</span>
+            <h3>共享厨房里的道歉面</h3>
+            <p>因为一次排班误会，两个人冷战了三天。最后是一碗煮糊了的面，让彼此都笑出了声，也把话说开了。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">74</span> 喜欢</button>
+              <span class="meta-time">11 月 · 宿舍日常</span>
+            </div>
+          </div>
+        </article>
+        <article class="story-card" data-cat="课堂">
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=640&q=80" alt="幸瘾校园故事中校园长廊里学生边走边交流的画面" width="640" height="400" loading="lazy">
+          <div class="story-body">
+            <span class="tag">课堂内外</span>
+            <h3>走廊尽头的那块留言板</h3>
+            <p>不知道谁先写下了第一句话。后来，那块留言板成了整层楼的情绪出口，也成了很多人被陌生人温柔接住的证据。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">211</span> 喜欢</button>
+              <span class="meta-time">10 月 · 校园观察</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物志 -->
+  <section class="section" id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">人物志</span>
+        <h2 id="people-title">幸瘾记录的那些年轻面孔</h2>
+        <p>校园故事的核心始终是人。幸瘾以校园np1v3的三重视角——旁观者、同行者与当事人——去理解每一位讲述者在校园中留下的独特轨迹。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="幸瘾人物志中校园写作社发起人林知夏的肖像" width="200" height="200" loading="lazy">
+          <h3>林知夏</h3>
+          <div class="role">校园写作社发起人</div>
+          <p>用两年时间把一本手写社刊做成全校传阅的校园读物，她相信文字可以让人被更好地理解。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="幸瘾人物志中校园影像记录者陈屿的肖像" width="200" height="200" loading="lazy">
+          <h3>陈屿</h3>
+          <div class="role">校园影像记录者</div>
+          <p>带着一台旧相机拍完整个学年，从清晨食堂到深夜自习室，他记录的是校园最真实的光。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="幸瘾人物志中校园公益小组组长苏晚的肖像" width="200" height="200" loading="lazy">
+          <h3>苏晚</h3>
+          <div class="role">校园公益小组组长</div>
+          <p>把旧书循环和课后陪伴做成常态项目，她说被需要的感觉，是校园给的宝贵礼物。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="幸瘾人物志中校园电台主播周远的肖像" width="200" height="200" loading="lazy">
+          <h3>周远</h3>
+          <div class="role">校园电台主播</div>
+          <p>每周三晚的校园广播，他读听众来信，也读自己写的稿子，让很多独处的夜晚有了陪伴。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 青春观察 -->
+  <section class="section" id="insight" aria-labelledby="insight-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">青春观察</span>
+        <h2 id="insight-title">幸瘾的校园资讯与叙事评析</h2>
+        <p>从内容趋势到生活细节，幸瘾持续整理与校园np1v3相关的观察与解读，让读者在故事之外，也能看到校园叙事的变化脉络。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <div class="date-box"><b>12</b><span>2026/12</span></div>
+          <div>
+            <h3>校园叙事为什么更需要细节</h3>
+            <p>当故事停在大词上，读者很难进入；而当它落在食堂排队、雨天借伞、课桌刻痕这些细节里，青春才真正被看见。幸瘾近期收到的投稿中，细节密度明显提升，这也是校园np1v3叙事越来越打动人的原因。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date-box"><b>11</b><span>2026/11</span></div>
+          <div>
+            <h3>社团活动正在成为故事富矿</h3>
+            <p>从策划到复盘，一场社团活动天然包含了协作、冲突与和解。幸瘾统计发现，社团类故事的平均阅读完成率高出整体水平，读者更愿意跟着人物走完一段完整经历。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date-box"><b>11</b><span>2026/11</span></div>
+          <div>
+            <h3>宿舍关系：最日常也最难写</h3>
+            <p>宿舍是校园叙事的微缩现场。幸瘾编辑团队在组稿时更看重真实摩擦后的修复过程，因为那才是关系真正成立的地方，也是校园np1v3视角里最容易被忽略的一层。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date-box"><b>10</b><span>2026/10</span></div>
+          <div>
+            <h3>成长选择类内容持续升温</h3>
+            <p>选课、实习、升学，这些议题背后是年轻人对自我确认的需求。幸瘾在秋季专题中加入更多人物自述，让选择的过程被完整呈现，而不是只给一个结果。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于幸瘾与校园叙事</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">幸瘾主要讲述什么类型的校园故事？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>幸瘾聚焦校园生活中的真实片段，包括宿舍相处、课堂互动、社团协作与成长选择等主题。所有内容以校园np1v3的多视角叙事方式展开，强调人物在不同位置上的感受差异，让故事更立体。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">校园np1v3的叙事方式有什么特点？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>它强调在同一段校园经历中，让旁观者、同行者与当事人三种视角同时存在。幸瘾在组稿时会刻意保留不同立场的声音，避免单一叙述，让读者理解事情往往比表面更复杂。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我可以向幸瘾投稿自己的校园故事吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。幸瘾长期开放校园故事投稿入口，欢迎在读学生、校园社群与毕业生分享自己的经历。我们更看重细节与真实感受，投稿后编辑会在五个工作日内给出反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">幸瘾的内容会用于商业合作吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>幸瘾会与校园社群、生活方式品牌开展内容共建，但所有合作内容都会明确标注。未经作者同意，不会将个人故事用于商业用途，这一点在投稿协议中有清晰说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#FBEBD0">加入共建</span>
+          <h2 id="contact-title">把你的校园故事交给幸瘾</h2>
+          <p>无论你是在校学生、校园社群组织者，还是关注青春叙事的内容伙伴，都欢迎与幸瘾取得联系。留下你的方向，我们会尽快回复，一起把值得被记住的校园故事讲完整。</p>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <input type="text" name="name" placeholder="你的称呼" aria-label="你的称呼" required>
+          <input type="email" name="email" placeholder="联系邮箱" aria-label="联系邮箱" required>
+          <select name="type" aria-label="合作方向">
+            <option value="投稿">校园故事投稿</option>
+            <option value="社群">校园社群共建</option>
+            <option value="品牌">品牌内容合作</option>
+            <option value="其他">其他方向</option>
+          </select>
+          <button type="submit">提交合作意向</button>
+          <div class="form-tip" id="formTip" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>幸瘾</div>
+        <p>幸瘾是一个专注校园生活的青春叙事品牌，用校园np1v3的多视角记录真实的成长故事，让每一段青春都被认真对待。</p>
+        <div class="share-row">
+          <button class="share-btn" id="copyLink">复制链接</button>
+          <button class="share-btn" id="shareTip">分享页面</button>
+        </div>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#about">关于幸瘾</a></li>
+          <li><a href="#stories">校园故事</a></li>
+          <li><a href="#people">人物志</a></li>
+          <li><a href="#insight">青春观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#contact">故事投稿</a></li>
+          <li><a href="#contact">社群共建</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>幸瘾</li>
+          <li>校园np1v3</li>
+          <li>青春成长故事</li>
+          <li>校园生活记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 幸瘾 · 校园叙事品牌 保留所有权利</span>
+      <span>内容为校园生活观察与创作整理，持续更新中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"幸瘾",
+      "alternateName":"幸瘾校园叙事",
+      "description":"幸瘾是专注校园生活的青春叙事品牌，以校园np1v3多视角记录真实校园成长故事。",
+      "foundingDate":"2019",
+      "areaServed":"CN",
+      "knowsAbout":["校园故事","青春成长","校园np1v3","校园生活记录"]
+    },
+    {
+      "@type":"WebSite",
+      "name":"幸瘾品牌官网",
+      "url":"https://www.xingyin-campus.example",
+      "inLanguage":"zh-CN",
+      "description":"幸瘾品牌官网，聚焦校园np1v3青春成长故事，分享校园生活记录、人物故事与青春资讯。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"幸瘾主要讲述什么类型的校园故事？",
+          "acceptedAnswer":{"@type":"Answer","text":"幸瘾聚焦校园生活中的真实片段，包括宿舍相处、课堂互动、社团协作与成长选择等主题，以校园np1v3多视角叙事展开。"}
+        },
+        {
+          "@type":"Question",
+          "name":"校园np1v3的叙事方式有什么特点？",
+          "acceptedAnswer":{"@type":"Answer","text":"强调在同一段校园经历中让旁观者、同行者与当事人三种视角同时存在，保留不同立场的声音。"}
+        },
+        {
+          "@type":"Question",
+          "name":"我可以向幸瘾投稿自己的校园故事吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以，幸瘾长期开放校园故事投稿入口，编辑会在五个工作日内给出反馈。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* Toast 通用 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#storyGrid .story-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      if(visible === 0){ showToast('该分类下暂无故事，敬请期待'); }
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){
+        numEl.textContent = n + 1;
+        heart.textContent = '♥';
+        showToast('已加入喜欢，感谢共鸣');
+      } else {
+        numEl.textContent = n - 1;
+        heart.textContent = '♡';
+        showToast('已取消喜欢');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享幸瘾');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); showToast('链接已复制，欢迎分享幸瘾'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, text: '幸瘾 · 校园成长故事', url: window.location.href })
+        .catch(function(){});
+    } else {
+      showToast('可复制页面链接，分享给同样关注校园故事的朋友');
+    }
+  });
+
+  /* 表单反馈 */
+  var form = document.getElementById('contactForm');
+  var formTip = document.getElementById('formTip');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var email = form.email.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!name){ formTip.textContent = '请填写你的称呼'; showToast('请填写你的称呼'); return; }
+    if(!re.test(email)){ formTip.textContent = '请填写有效的联系邮箱'; showToast('邮箱格式看起来不太对'); return; }
+    formTip.textContent = '已收到你的意向，幸瘾会尽快与你联系。';
+    showToast('提交成功，感谢你愿意分享校园故事');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
